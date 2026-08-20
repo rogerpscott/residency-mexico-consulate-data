@@ -1,0 +1,15 @@
+field,type,description
+country,text,ISO 3166-1 alpha-2 country code
+consulate,text,Published city label of the Mexican consulate
+consulate_slug,text,Stable ResidencyMexico identifier
+currency,text,ISO 4217 currency code used by the source
+residency_type,text,temporary or permanent
+evidence_route,text,monthly_income or savings_balance
+amount,decimal,Amount published by the consulate in the stated currency
+statement_months,integer,Number of months of evidence requested by the source
+source_url,url,Direct consulate or SRE source supporting this figure
+source_title,text,Human-readable title of the source
+verified_at,date,Date ResidencyMexico checked the source in YYYY-MM-DD format
+scope_note,text,Material limitation needed to interpret the figure
+residency_mexico_page,url,ResidencyMexico page for the named consulate
+
