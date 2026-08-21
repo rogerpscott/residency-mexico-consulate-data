@@ -4,6 +4,7 @@ title: "2026 Mexican Consulate Economic Solvency Requirements — Officially Pub
 type: dataset
 version: "2026.08.20"
 date-released: "2026-08-20"
+doi: "10.5281/zenodo.22036692"
 authors:
   - family-names: "Scott"
     given-names: "Roger"
@@ -16,4 +17,3 @@ abstract: >-
   Local-currency income and savings requirements published by Mexican
   consulates for Temporary and Permanent Residency visa applications, with
   figure-level source URLs and verification dates.
-

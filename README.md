@@ -16,16 +16,17 @@ useful for planning but are not represented as official publications.
 - Coverage: 26 figures from 8 United States consulates
 - File: [`releases/2026.08.20/official-consulate-requirements.csv`](releases/2026.08.20/official-consulate-requirements.csv)
 - Canonical methodology: <https://residencymexico.com/data>
+- DOI: <https://doi.org/10.5281/zenodo.22036692>
 - Licence: [CC BY 4.0](LICENSE.md)
 
 ## Citation
 
 > ResidencyMexico (2026). _2026 Mexican Consulate Economic Solvency
 > Requirements — Officially Published Figures_ (Version 2026.08.20).
-> https://residencymexico.com/data
+> <https://doi.org/10.5281/zenodo.22036692>
 
-The repository includes `CITATION.cff` for citation-aware tools. A DOI will be
-added after the first release is deposited with Zenodo.
+The repository includes `CITATION.cff` for citation-aware tools. The concept
+DOI for all versions is `10.5281/zenodo.22036691`.
 
 ## Important limitation
 
