@@ -1,10 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it using the following metadata."
-title: "2026 Mexican Consulate Economic Solvency Requirements — Officially Published Figures"
+title: "Mexican Consulate Residency Requirements 2026"
 type: dataset
-version: "2026.08.20"
-date-released: "2026-08-20"
-doi: "10.5281/zenodo.22036692"
+version: "2026.12.29"
+date-released: "2026-12-29"
 authors:
   - family-names: "Scott"
     given-names: "Roger"
@@ -14,6 +13,8 @@ license: "CC-BY-4.0"
 url: "https://residencymexico.com/data"
 repository-code: "https://github.com/rogerpscott/residency-mexico-consulate-data"
 abstract: >-
-  Local-currency income and savings requirements published by Mexican
-  consulates for Temporary and Permanent Residency visa applications, with
-  figure-level source URLs and verification dates.
+  Income and savings figures for Mexican Temporary and Permanent Residency at
+  66 consulates. Figures published by the consulates themselves carry
+  figure-level source URLs and review dates. ResidencyMexico formula estimates
+  are kept in separate columns. Attribution: ResidencyMexico,
+  https://residencymexico.com/data

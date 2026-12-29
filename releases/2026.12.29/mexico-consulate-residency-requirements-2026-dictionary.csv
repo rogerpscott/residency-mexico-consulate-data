@@ -1,0 +1,39 @@
+field,type,description
+consulate_name,text,Name of the Mexican consulate or consular post.
+country,text,Country where the consulate is located.
+slug,text,Unique ResidencyMexico identifier for the consulate.
+residencymexico_url,url,ResidencyMexico page for this consulate.
+currency,text,"ISO 4217 currency code for all amounts except the columns ending in _original_mxn: USD, CAD, EUR or GBP."
+temporary_income_monthly,decimal,Monthly income for Temporary Residency in the row currency. Official consulate figure only.
+temporary_savings,decimal,Savings or investment balance for Temporary Residency in the row currency. Official consulate figure only.
+permanent_income_monthly,decimal,Monthly income (generally pension income) for Permanent Residency in the row currency. Official consulate figure only.
+permanent_savings,decimal,Savings or investment balance for Permanent Residency in the row currency. Official consulate figure only.
+per_dependent_monthly,decimal,"Monthly amount per dependent in the row currency, only if published by the consulate. In Las Vegas, San Diego and San Francisco this is a family-unity or family-reunification amount; see official_notes."
+figure_source,text,"Summary of the four main income and savings fields, excluding dependents. official_site: all four were published by the consulate. mixed: some were published by the consulate. estimate: none were published by the consulate and at least one ResidencyMexico formula estimate is listed. unavailable: none were published by the consulate and no formula estimate is listed."
+official_source_url,url,"Consulate source URL or URLs for the official figures, separated by ' | ' when there are several. Empty when there is no official figure."
+last_reviewed_date,date,"YYYY-MM-DD. For rows with official figures, the most recent date ResidencyMexico checked any official figure in the row. Otherwise, the date recorded for the consulate on ResidencyMexico. This is a review date, not necessarily the date the consulate published the document."
+official_source_titles,text,"Recorded titles of the official source documents, separated by ' | '. Some titles include the document date. Empty if no title was recorded."
+temporary_income_monthly_provenance,text,"Provenance of temporary residency monthly income in the source data: official_site, federal_formula, third_party_comparison, legacy_unverified or not_recorded."
+temporary_savings_provenance,text,"Provenance of temporary residency savings in the source data: official_site, federal_formula, third_party_comparison, legacy_unverified or not_recorded."
+permanent_income_monthly_provenance,text,"Provenance of permanent residency monthly income in the source data: official_site, federal_formula, third_party_comparison, legacy_unverified or not_recorded."
+permanent_savings_provenance,text,"Provenance of permanent residency savings in the source data: official_site, federal_formula, third_party_comparison, legacy_unverified or not_recorded."
+per_dependent_monthly_provenance,text,"Provenance of per dependent in the source data: official_site, federal_formula, third_party_comparison, legacy_unverified or not_recorded."
+temporary_income_monthly_official_url,url,Official consulate source URL for temporary residency monthly income. Empty unless the figure is official_site.
+temporary_savings_official_url,url,Official consulate source URL for temporary residency savings. Empty unless the figure is official_site.
+permanent_income_monthly_official_url,url,Official consulate source URL for permanent residency monthly income. Empty unless the figure is official_site.
+permanent_savings_official_url,url,Official consulate source URL for permanent residency savings. Empty unless the figure is official_site.
+per_dependent_monthly_official_url,url,Official consulate source URL for per dependent. Empty unless the figure is official_site.
+temporary_income_monthly_official_reviewed_date,date,Date ResidencyMexico last checked the official figure for temporary residency monthly income (YYYY-MM-DD). Empty unless the figure is official_site.
+temporary_savings_official_reviewed_date,date,Date ResidencyMexico last checked the official figure for temporary residency savings (YYYY-MM-DD). Empty unless the figure is official_site.
+permanent_income_monthly_official_reviewed_date,date,Date ResidencyMexico last checked the official figure for permanent residency monthly income (YYYY-MM-DD). Empty unless the figure is official_site.
+permanent_savings_official_reviewed_date,date,Date ResidencyMexico last checked the official figure for permanent residency savings (YYYY-MM-DD). Empty unless the figure is official_site.
+per_dependent_monthly_official_reviewed_date,date,Date ResidencyMexico last checked the official figure for per dependent (YYYY-MM-DD). Empty unless the figure is official_site.
+official_notes,text,"Conditions recorded for the official figures, such as statement periods, eligibility and currency conversion."
+temporary_income_monthly_original_mxn,decimal,"Original amount in Mexican pesos that the consulate published for temporary residency monthly income, when it published in pesos. Only El Paso and Washington, DC. The corresponding figure in currency is ResidencyMexico's conversion."
+temporary_savings_original_mxn,decimal,"Original amount in Mexican pesos that the consulate published for temporary residency savings, when it published in pesos. Only El Paso and Washington, DC. The corresponding figure in currency is ResidencyMexico's conversion."
+permanent_income_monthly_original_mxn,decimal,"Original amount in Mexican pesos that the consulate published for permanent residency monthly income, when it published in pesos. Only El Paso and Washington, DC. The corresponding figure in currency is ResidencyMexico's conversion."
+permanent_savings_original_mxn,decimal,"Original amount in Mexican pesos that the consulate published for permanent residency savings, when it published in pesos. Only El Paso and Washington, DC. The corresponding figure in currency is ResidencyMexico's conversion."
+residencymexico_estimate_temporary_income_monthly,decimal,ResidencyMexico formula estimate for temporary residency monthly income in the row currency. Not published by this consulate. Empty when an official figure exists or the source value has other provenance.
+residencymexico_estimate_temporary_savings,decimal,ResidencyMexico formula estimate for temporary residency savings in the row currency. Not published by this consulate. Empty when an official figure exists or the source value has other provenance.
+residencymexico_estimate_permanent_income_monthly,decimal,ResidencyMexico formula estimate for permanent residency monthly income in the row currency. Not published by this consulate. Empty when an official figure exists or the source value has other provenance.
+residencymexico_estimate_permanent_savings,decimal,ResidencyMexico formula estimate for permanent residency savings in the row currency. Not published by this consulate. Empty when an official figure exists or the source value has other provenance.

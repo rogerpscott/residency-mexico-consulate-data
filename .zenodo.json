@@ -1,0 +1,40 @@
+{
+  "title": "Mexican Consulate Residency Requirements 2026",
+  "upload_type": "dataset",
+  "description": "<p>One row for each of the 66 Mexican consulates tracked by ResidencyMexico, with 2026 income and savings requirements for Temporary and Permanent Residency. Official figures, taken from the consulates' own publications, are kept in separate columns from ResidencyMexico formula estimates. Current data and methodology: https://residencymexico.com/data. This snapshot was exported on 29 December 2026 and contains 66 official figures from 17 consulates. The 2027 figures are expected after INEGI publishes the 2027 UMA (around January 2027) and consulates reissue their requirement sheets (around 1 February 2027). Licensed under CC BY 4.0. Attribution: ResidencyMexico, https://residencymexico.com/data.</p><p>Official figures were recorded for 17 of the 66 consulates. Formula estimates are ResidencyMexico calculations for planning only and are not figures published by a consulate.</p><p>Source: <a href=\"https://residencymexico.com/data\">ResidencyMexico consulate requirements dataset</a>.</p>",
+  "creators": [
+    {
+      "name": "Scott, Roger",
+      "affiliation": "ResidencyMexico"
+    }
+  ],
+  "keywords": [
+    "Mexico",
+    "Mexican residency",
+    "immigration",
+    "consulates",
+    "temporary residency",
+    "permanent residency",
+    "visas",
+    "relocation",
+    "retirement abroad",
+    "UMA"
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "publication_date": "2026-12-29",
+  "version": "v2026.12.29",
+  "related_identifiers": [
+    {
+      "identifier": "https://residencymexico.com/data",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/rogerpscott/residency-mexico-consulate-data/tree/v2026.12.29",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ]
+}
