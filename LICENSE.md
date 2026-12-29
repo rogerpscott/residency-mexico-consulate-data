@@ -8,3 +8,5 @@ provided that you give appropriate credit to ResidencyMexico, link to the
 licence, and indicate whether changes were made.
 
 Licence text: <https://creativecommons.org/licenses/by/4.0/legalcode>
+
+Attribution: ResidencyMexico, <https://residencymexico.com/data>
